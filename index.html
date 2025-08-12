@@ -1,0 +1,116 @@
+<DOCTYPE html>
+    <html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name= "viewport" content="widht=device-widht, initial-scale=1" />
+    <title>My CV in HTML</title>
+    <style> 
+     :root{
+        --bg:#0f1724; --card:#0b1220; --accent:#06b6d4; --muted: #94a3b8; --text:#e6eef6; --max-w: 900px; 
+     }
+
+     *{box-sizing:boder-box}
+     body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, "Helvetica Neue", Arial; margin:0;background: linear-gradient(180deg,#071022 0%, #0b1524 100%0); color:var(--text); -webkit-font-smoothing:antialiased; padding: 40px 20px}
+     .wrap{max-width: var(--max-w); margin:0 auto}
+     .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent); border: 1px solid rgba(255,255,255,0.04); border-radius: 12px; padding: 28px;}
+     header{display: flex; gap: 20px; align-items: center;}
+     .avatar{width: 92px; height: 92px; border-radius: 12px; background: linear-gradient(135deg,var(--accent),#7c3ead); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 28px;}
+     h1{margin: 0; font-size: 24px;}
+     .meta{color:var(--muted); font-size: 14px;}
+     section{margin-bottom: 18px;}
+     h2{font-size: 22px; margin: 0 0 10px 0; padding-top: 30px;}
+     p {margin:0 0 8px 0; line-height:1.45}
+     ul {margin: 8px 0 0 18px}
+     .contactemail{font-size:14px; color:var(--muted)}
+     .contactphone{font-size:14px; color:var(--muted)}
+     .contactlink{font-size:14px; color:var(--muted)}
+     @media (max-widht:820px){.avatar{width: 72px;height: 72px;}}
+     
+     </style>
+</head>
+<body>
+    <div class="wrap">
+        <div class="card">
+            <header>
+                <div class="avatar">YN</div>
+                <div>
+                    <h1>Marcos Philipe Silva Nunes</h1>
+                    <div class="meta">Located: Belo Horizonte, Minas Gerais, Brazil</div>
+                    <div class="contactemail">Email: marcosphilipe40@gmail.com</div>
+                    <div class="contactphone">Phone: 31 989227283</div>
+                    <div class="contactlink">Linkedin: <a href="https://www.linkedin.com/in/marcosphilipesilvanunes-ab5476288/" target="_blank" style="color: var(--accent)">linkedin.com/in/myprofile</a></div>
+            </header>
+
+            <div class="cols">
+                <main>
+                    <section class="section">
+                        <h2>Professional Summary</h2>
+                        <p>IT Analyst with 2 years of experience in Zabbix, Grafana, Office, Docker.</p>
+                    </section>
+
+                    <section class="section">
+                        <h2>Experience</h2>
+                    <div class="experience">
+                        <div class="job">
+                            <div class="title">Junior - RemOpt Consultoria</div>
+                            <div class="muted">Belo Horizonte, Minas Gerais, Brazil</div>
+                            <ul>
+                                <li>Implementing e monitoring for the dashboards on the Zabbix and Grafana</li>
+                                <li>User Support with varius tips of the problems (Office, Printer, Notebooks and Software Maintenance)</li>
+                            </ul>
+                    
+                        </div>
+                    </div> 
+                </section>
+
+                <section class="section2">
+                    <h2>Education</h2>
+                    <div>
+                        <div class="muted">Graduation in System Development Analyst, PUC</div>
+                        <div class="muted">Technical course in Information Technology (IT), Senai</div>
+                    </div>
+                </section>
+
+                <section class="section3">
+                    <h2>Languages</h2>
+                    <p> English (Basic > Intermediate)</p>
+                    <p> Portuguese (Native)</p>
+                    <p> Spanish (Intermediate)</p>
+                </section>
+                </main>
+
+                <aside> 
+                    <section class="section4">
+                        <h2>Skills</h2>
+                        <div class="skill">HTML <span class="muted">Iniciate</span></div>
+                        <div class="bar"><i style="width:85%"></i></div>
+                        <div class="skill">CSS <span class="muted">Iniciate</span></div>
+                        <div class="bar"><i style="width:85%"></i></div>
+                        <div class="skill">SQL <span class="muted">Iniciate</span></div>
+                        <div class="bar"><i style="width:85%"></i></div>
+                         <div class="skill">Zabbix <span class="muted">Intermediate</span></div>
+                         <div class="bar"><i style="width:85%"></i></div>
+                         <div class="skill">Grafana <span class="muted">Intermediate</span></div>
+                         <div class="bar"><i style="width:85%"></i></div>
+                         <div class="skill">Docker <span class="muted">Iniciate</span></div>
+                         <div class="bar"><i style="width:85%"></i></div>
+                    </section>
+
+                    <section class="section5">
+                        <h2>Certificates</h2>
+                        <ul>
+                            <li>Endpoint Security</li>
+                            <li>NLW Unite - Fullstack</li>
+                        </ul>
+                    </section>
+                </aside>
+            </div>
+            
+            <footer style="margin-top: 18px; font-size: 13px; color: var(--muted);">
+                <p>&copy<em> Marcos Philipe Silva Nunes , 12/08/2025</em></p>
+            </footer>
+        </div>
+    </div>
+</body>
+    </html>
+</DOCTYPE>
